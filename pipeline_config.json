@@ -1,0 +1,9 @@
+{
+  "base_model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "lora_adapter": "C:\\Users\\UTKARSH\\llm-ecommerce-rag\\models\\lora_adapter",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "faiss_index": "C:\\Users\\UTKARSH\\llm-ecommerce-rag\\faiss_index\\products.index",
+  "num_rag_docs": 10000,
+  "retrieval_top_k": 3,
+  "device": "cuda"
+}
